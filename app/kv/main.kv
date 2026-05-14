@@ -1,0 +1,35 @@
+<MainView>:
+    orientation: "vertical"
+    padding: dp(24)
+    spacing: dp(16)
+
+    Label:
+        text: "Kivy MVC Template"
+        font_size: "24sp"
+        size_hint_y: None
+        height: dp(48)
+
+    Label:
+        id: counter_label
+        text: root.counter_text
+        font_size: "72sp"
+
+    BoxLayout:
+        size_hint_y: None
+        height: dp(64)
+        spacing: dp(12)
+
+        Button:
+            text: "-"
+            font_size: "24sp"
+            on_release: root.dispatch("on_decrement")
+
+        Button:
+            text: "Reset"
+            font_size: "20sp"
+            on_release: root.dispatch("on_reset")
+
+        Button:
+            text: "+"
+            font_size: "24sp"
+            on_release: root.dispatch("on_increment")
